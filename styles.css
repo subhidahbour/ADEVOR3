@@ -407,4 +407,154 @@ hr {
     display: inline;
 }
 
-.create_or_update_file returned successfully. Would you like me to do anything else?
+/* ensure sections are not hidden behind fixed header */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 1.5rem;
+        border-bottom: none;
+        padding-bottom: 1rem;
+    }
+
+    .navigation ul {
+        gap: 1.5rem;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        gap: 2rem;
+        margin: 3rem auto;
+    }
+
+    .heroimg {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .hero-content {
+        align-items: center;
+        text-align: center;
+    }
+
+    .name {
+        font-size: 3rem;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .aboutMe {
+        flex-direction: column-reverse;
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    .aboutusimg {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .works-list {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .contact {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .contactcontainer {
+        padding: 2rem;
+        margin: 3rem auto;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 1rem;
+        margin: 1rem auto;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .navigation ul {
+        flex-direction: column;
+        gap: 0.8rem;
+        align-items: center;
+    }
+
+    .hero {
+        padding: 0 1rem;
+        margin: 2rem auto;
+    }
+
+    .name {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+
+    .title {
+        font-size: 1.2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 1rem;
+    }
+
+    .ORDER, .cv {
+        width: 100%;
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .aboutMe {
+        padding: 1.5rem;
+    }
+
+    .TextTitle {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .aboutname, .abouttitle {
+        font-size: 1.5rem;
+    }
+
+    .Works {
+        padding: 3rem 1rem;
+    }
+
+    .works-list {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 1rem;
+    }
+
+    .works-list li img {
+        height: 100px;
+    }
+
+    .contactcontainer {
+        padding: 1.5rem;
+        margin: 2rem auto;
+    }
+
+    .contact {
+        gap: 1rem;
+    }
+
+    .emailandphone {
+        width: 100%;
+        justify-content: center;
+    }
+}
