@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <title>ADEVOR</title>
+</head>
+<body>
+
+<header>
+    <img class="logo" src="assets/svg/logo-mark.svg" alt="ADEVOR LOGO"/>
+    <nav class="navigation">
+        <ul>
+            <li><a href="#aboutMe">About Us</a></li>
+            <li><a href="#MyWorks">My Works</a></li>
+            <li><a href="#contactMe">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<hr/>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="name">ADEVOR</h1>
+        <p class="designer-name">BY SUBHI</p>
+        <h2 class="title">clothing</h2>
+        <div class="hero-buttons">
+            <a class="ORDER" href="#contactMe">ORDER</a>
+            <a class="cv" href="assets/CV.pdf" download>
+                Download CV
+                <img src="assets/svg/download.svg" alt="download button" />
+            </a>
+        </div>
+    </div>
+    <img class="heroimg" src="assets/svg/Hero.svg" alt="hero image" />
+    <img class="arrow" src="assets/svg/arrow.svg" alt="arrow" />
+</section>
+
+<section class="aboutMe" id="aboutMe">
+    <img src="assets/svg/AboutMe.svg" alt="aboutus image" class="aboutusimg"/>
+
+    <div class="textcontainer">
+        <div class="TextTitle">
+            <h1 class="aboutname">About</h1>
+            <h1 class="abouttitle">Us</h1>
+            <img src="assets/svg/lightbulb.svg" alt="lightbulb" class="light" />
+        </div>
+        <p class="aboutuspar">
+            clothing every version of you (the best).
+        </p>
+    </div>
+</section>
+
+<section class="Works" id="MyWorks">
+    <div class="workscontainer">
+        <div class="projectTitle">
+            <h1 class="aboutname">My recent</h1>
+            <h1 class="aboutTitle">works</h1>
+        </div>
+        <ul class="works-list">
+            <li>
+                <a href="#"><img src="assets/imgs/landingPage.png" alt="landing page"/></a>
+            </li>
+            <li>
+                <a href="#"><img src="assets/imgs/webApp.png" alt="web app"/></a>
+            </li>
+            <li>
+                <a href="#"><img src="assets/imgs/app.png" alt="app"/></a>
+            </li>
+            <li>
+                <a href="#"><img src="assets/imgs/landingPage.png" alt="landing page"/></a>
+            </li>
+            <li>
+                <a href="#"><img src="assets/imgs/webApp.png" alt="web app"/></a>
+            </li>
+            <li>
+                <a href="#"><img src="assets/imgs/app.png" alt="app"/></a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section class="contactcontainer" id="contactMe">
+    <div class="contacttitle">
+        <h1 class="aboutname">Contact</h1>
+        <h1 class="aboutTitle">Me</h1>
+    </div>
+    <div class="contact">
+        <div class="emailandphone">
+            <img src="assets/svg/Email.svg" alt="email logo"/>
+            <a href="javascript:void(0);" onclick="openOutlook()"><h3>subhidahbour00@gmail.com</h3></a>
+        </div>
+        <div class="emailandphone">
+            <img src="assets/svg/phone.svg" alt="phone logo"/>
+            <a href="tel:+966784563478"><h3>+966 78 456 3478</h3></a>
+        </div>
+    </div>
+</section>
+
+<hr />
+<footer>
+    <p>BUILT BY SUBHI</p>
+</footer>
+
+<script>
+function openOutlook() {
+    window.location.href = "ms-outlook://emails/mailto:subhidahbour00@gmail.com";
+}
+</script>
+
+</body>
+</html>
