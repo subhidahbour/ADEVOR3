@@ -9,7 +9,11 @@
 <body>
 
 <header>
-    <img class="logo" src="assets/imgs/adev-logo.png" alt="ADEVOR LOGO"/>
+    <div class="logo-container">
+        <img class="logo" src="assets/imgs/adev-logo.png" alt="ADEVOR LOGO"
+             onerror="this.style.display='none'; document.querySelector('.logo-text').style.display='block';" />
+        <span class="logo-text">ADEVOR</span>
+    </div>
     <nav class="navigation">
         <ul>
             <li><a href="#aboutMe">About Us</a></li>
@@ -107,6 +111,21 @@
 function openOutlook() {
     window.location.href = "ms-outlook://emails/mailto:subhidahbour00@gmail.com";
 }
+
+// ensure logo-text hidden when image loads
+window.addEventListener('load', function(){
+    var img = document.querySelector('.logo');
+    var txt = document.querySelector('.logo-text');
+    if(img && txt){
+        if(img.complete && img.naturalWidth!==0){
+            txt.style.display = 'none';
+            img.style.display = 'block';
+        } else if(img.naturalWidth===0){
+            img.style.display = 'none';
+            txt.style.display = 'block';
+        }
+    }
+});
 </script>
 
 </body>
